@@ -1,0 +1,14 @@
+# Hardhat files
+cache/
+artifacts/
+node_modules/
+
+# Config files with secrets
+hardhat.config.js
+
+# Environment files
+.env
+.env.local
+
+# Build files
+*.log

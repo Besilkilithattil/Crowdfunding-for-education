@@ -1,0 +1,4 @@
+project_id = "mzdozbqanwzosjbbgcdp"
+
+[functions.get-razorpay-key]
+verify_jwt = false
